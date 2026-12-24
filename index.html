@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>براند موشن | تصميم مواقع ولوجو وموشن</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#14132b;--card:#1e1c40;--pur:#8b6cff;--or:#ff7b5a;--tx:#fff;--mu:#b9b8d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Cairo,Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:18px;flex-wrap:wrap;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;direction:ltr;letter-spacing:2px}
+.brand svg{width:46px}
+nav ul{display:flex;gap:22px;list-style:none;color:var(--mu)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding-block:60px 90px}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.35;font-weight:900}
+.hero p{color:var(--mu);font-size:1.15rem;margin:16px 0 30px;max-width:34em}
+.btn{display:inline-block;background:var(--or);color:var(--bg);font-weight:800;padding:12px 30px;border-radius:50px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.alt{background:none;color:var(--tx);border:2px solid var(--pur);margin-inline-start:8px}
+.hero svg{width:100%;max-width:380px;margin:auto;display:block}
+.bar{animation:go 2.4s ease-in-out infinite}
+.bar:nth-of-type(2){animation-delay:.2s}.bar:nth-of-type(3){animation-delay:.4s}
+@keyframes go{50%{transform:translateX(-18px)}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}html{scroll-behavior:auto}}
+section{padding-block:60px}
+h2{font-size:2.1rem;font-weight:900;margin-bottom:24px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid #34315f}
+.row h3{font-size:1.35rem}
+.row p{color:var(--mu)}
+.price{text-align:end;white-space:nowrap;font-weight:900;font-size:1.6rem;color:var(--or)}
+.price small{display:block;font-size:.8rem;color:var(--mu);font-weight:400}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style-position:inside}
+.steps li{border-top:4px solid var(--pur);padding-top:12px;font-weight:800;font-size:1.15rem}
+.steps p{color:var(--mu);font-weight:400;font-size:1rem}
+.contact{background:var(--pur);border-radius:32px;padding:50px 24px;text-align:center}
+.contact div{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:20px}
+.contact .btn{background:var(--bg);color:var(--tx)}
+.pick{display:inline-block;position:relative;vertical-align:middle}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.menu{position:absolute;top:110%;right:0;z-index:5;background:var(--card);border:2px solid var(--pur);border-radius:16px;padding:8px;min-width:210px}
+.menu a{display:block;padding:10px;text-align:center;direction:ltr;font-weight:800;border-radius:10px}
+.menu a:hover{background:var(--pur)}
+.float{position:fixed;left:16px;bottom:16px;z-index:10}.float .menu{top:auto;bottom:110%;right:auto;left:0}
+.float summary{background:#25d366}
+video{width:100%;border-radius:20px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px}
+.why p{color:var(--mu)}
+.faq details{border-bottom:1px solid #34315f;padding:16px 0}.faq summary{font-weight:800;font-size:1.1rem}.faq p{color:var(--mu)}
+footer{text-align:center;color:var(--mu);padding:30px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-block:30px 50px}.steps{grid-template-columns:1fr}nav ul{gap:16px}.row{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="logo" viewBox="560 105 340 280">
+  <rect class="bar" x="597" y="157" width="53" height="28" rx="14" fill="#ff7b5a"/>
+  <rect class="bar" x="566" y="230" width="84" height="28" rx="14" fill="#ff7b5a"/>
+  <rect class="bar" x="608" y="304" width="42" height="28" rx="14" fill="#ff7b5a"/>
+  <path d="M667 112H775C835 112 873 145 873 185C873 212 858 233 835 243C869 254 890 279 890 310C890 350 852 377 795 377H667Z" fill="#8b6cff"/>
+  <path d="M730 185L807 244L730 304Z" fill="#fff"/>
+ </symbol>
+</svg>
+
+<nav class="w">
+ <a class="brand" href="#"><svg viewBox="0 0 340 280"><use href="#logo"/></svg>BRAND MOTION</a>
+ <ul><li><a href="#about">مين إحنا</a></li><li><a href="#prices">الأسعار</a></li><li><a href="#how">طريقة الشغل</a></li><li><a href="#contact">تواصل</a></li></ul>
+</nav>
+
+<header class="w hero">
+ <div>
+  <h1>فكرتك حلوة؟<br>يلا نحرّكها.</h1>
+  <p>براند موشن بتصمم موقعك ولوجوك وفيديوهات الموشن، عشان البراند بتاعك يبان ويتحفظ.</p>
+  <details class="pick " name="wa"><summary class="btn">كلّمنا واتساب</summary><div class="menu"><a href="https://wa.me/201551892486">01551892486</a><a href="https://wa.me/201002062979">01002062979</a></div></details>
+  <a class="btn alt" href="#prices">شوف الأسعار</a>
+ </div>
+ <svg viewBox="0 0 340 280" role="img" aria-label="لوجو براند موشن"><use href="#logo"/></svg>
+</header>
+
+<main class="w">
+<section id="about">
+ <h2>مين إحنا</h2>
+ <p>براند موشن فريق تصميم بيشتغل على المواقع واللوجو والموشن، عشان البراند بتاعك يطلع بشكل واحد متناسق من أول اللوجو لحد الموقع.</p>
+ <video controls playsinline preload="metadata" src="brand_motion_final.mp4" onerror="this.hidden=true"></video>
+</section>
+
+<section class="why">
+ <div><h3>كل حاجة في مكان واحد</h3><p>اللوجو والموقع والفيديو من نفس الفريق.</p></div>
+ <div><h3>متظبط على الموبايل</h3><p>مواقعنا بتتصمم للموبايل والكمبيوتر.</p></div>
+ <div><h3>سعر واضح من الأول</h3><p>بنتفق على التفاصيل والسعر قبل ما نبدأ.</p></div>
+</section>
+
+<section id="prices">
+ <h2>الخدمات والأسعار</h2>
+ <!-- عدّل الأسعار من هنا -->
+ <div class="row"><div><h3>تصميم لوجو</h3><p>3 أفكار، تعديلين، وملفات جاهزة للطباعة والسوشيال.</p></div><div class="price"><small>يبدأ من</small>375 ج.م</div></div>
+ <div class="row"><div><h3>هوية بصرية كاملة</h3><p>لوجو وألوان وخطوط وكارت شخصي وقوالب سوشيال.</p></div><div class="price"><small>يبدأ من</small>1,000 ج.م</div></div>
+ <div class="row"><div><h3>صفحة هبوط</h3><p>صفحة واحدة لعرض خدمة أو منتج، ومتظبطة على الموبايل.</p></div><div class="price"><small>يبدأ من</small>1,200 ج.م</div></div>
+ <div class="row"><div><h3>موقع شركة</h3><p>مع فورم تواصل وتهيئة أساسية لجوجل.</p></div><div class="price"><small>يبدأ من</small>2,250 ج.م</div></div>
+ <div class="row"><div><h3>متجر إلكتروني</h3><p>منتجات وسلة وطلبات ولوحة تحكم.</p></div><div class="price"><small>يبدأ من</small>4,500 ج.م</div></div>
+ <div class="row"><div><h3>فيديو موشن</h3><p>لحد 30 ثانية، بموسيقى ومؤثرات.</p></div><div class="price"><small>يبدأ من</small>625 ج.م</div></div>
+ <p style="color:var(--mu);margin-top:14px">السعر النهائي بيتحدد حسب تفاصيل المشروع. الدومين والاستضافة بيتحسبوا لوحدهم.</p>
+</section>
+
+<section id="how">
+ <h2>بنشتغل إزاي</h2>
+ <ol class="steps">
+  <li>نسمعك<p>تحكيلنا عن مشروعك وجمهورك.</p></li>
+  <li>نصمم<p>نعرض عليك الفكرة الأولى.</p></li>
+  <li>نظبط<p>نعدّل لحد ما توافق.</p></li>
+  <li>نسلّم<p>تستلم ملفاتك أو موقعك شغال.</p></li>
+ </ol>
+</section>
+
+<section class="faq">
+ <h2>أسئلة شائعة</h2>
+ <details><summary>الأسعار شاملة الدومين والاستضافة؟</summary><p>لأ، بيتحسبوا لوحدهم حسب اختيارك.</p></details>
+ <details><summary>التسليم بياخد قد إيه؟</summary><p>حسب حجم المشروع، وبنحدد الميعاد معاك قبل ما نبدأ.</p></details>
+ <details><summary>ممكن أطلب تعديلات؟</summary><p>أيوه، وبنتفق على عددها في أول الشغل.</p></details>
+ <details><summary>أبدأ إزاي؟</summary><p>ابعتلنا على واتساب نوع الخدمة ونبذة عن مشروعك.</p></details>
+</section>
+
+<section id="contact" class="contact">
+ <h2>جاهز تحرّك براندك؟</h2>
+ <p>ابعتلنا على واتساب أو اتصل بينا.</p>
+ <div><details class="pick dark" name="wa"><summary class="btn">اختار رقم واتساب</summary><div class="menu"><a href="https://wa.me/201551892486">01551892486</a><a href="https://wa.me/201002062979">01002062979</a></div></details></div>
+ <div><a class="btn" href="tel:+201551892486">اتصل: 01551892486</a><a class="btn" href="tel:+201002062979">اتصل: 01002062979</a></div>
+</section>
+</main>
+<details class="pick float" name="wa"><summary class="btn">واتساب</summary><div class="menu"><a href="https://wa.me/201551892486">01551892486</a><a href="https://wa.me/201002062979">01002062979</a></div></details>
+<footer>© 2026 Brand Motion</footer>
+</body>
+</html>
